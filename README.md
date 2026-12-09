@@ -14,6 +14,8 @@
 
 ## Запуск
 
+Учебная работа с файлами, правами и пакетами в Ubuntu представлена в [отчёте по Linux](linux-report.md). В нём собраны команды и снимки терминала VirtualBox.
+
 На Linux понадобятся Git, Docker Engine и Docker Compose. Для проверки API установите также Bash, curl и jq.
 
 ```bash
