@@ -49,7 +49,7 @@
         <mxCell id="title" parent="1" vertex="1" value="Как запрос проходит через систему" style="text;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=33;fontStyle=1;fontColor=#17374D;">
           <mxGeometry as="geometry" x="38" y="53" width="1400" height="47" />
         </mxCell>
-        <mxCell id="caption" parent="1" vertex="1" value="Целевая схема. NGINX принимает внешний HTTP-трафик. В текущем стенде клиенты обращаются к портам сервисов напрямую." style="text;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=19;fontStyle=0;fontColor=#17374D;">
+        <mxCell id="caption" parent="1" vertex="1" value="NGINX принимает внешние запросы на порту 8080. Внутренние вызовы между сервисами идут по сети Compose." style="text;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=19;fontStyle=0;fontColor=#17374D;">
           <mxGeometry as="geometry" x="38" y="105" width="1400" height="33" />
         </mxCell>
         <mxCell id="gw" parent="1" vertex="1" value="NGINX&#10;API Gateway&#10;Вход от клиентов" style="rounded=1;whiteSpace=wrap;fillColor=#E9EEFF;strokeColor=#4A5D98;strokeWidth=2;fontFamily=Segoe UI;fontSize=18;fontColor=#17374D;">

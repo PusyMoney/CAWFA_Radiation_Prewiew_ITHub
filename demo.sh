@@ -41,9 +41,10 @@ api() {
 }
 
 player=$(date +%s%6N)
-dose="http://127.0.0.1:8081/players/$player/dose"
-pending="http://127.0.0.1:8082/players/$player/pending"
-card="http://127.0.0.1:8083/players/$player"
+gateway=http://127.0.0.1:8080
+dose="$gateway/doses/players/$player/dose"
+pending="$gateway/commands/players/$player/pending"
+card="$gateway/admin/players/$player"
 
 run_compose up --build -d
 wait_for "$pending" 200
@@ -65,7 +66,7 @@ api GET "$card"
 jq -e --argjson id "$command_id" '.dose == 37.5 and .pendingCommandId == $id' <<<"$response" >/dev/null
 
 api PUT "$dose" -H 'Content-Type: application/json' -d '{"value":0}'
-api POST "http://127.0.0.1:8082/commands/$command_id/ack"
+api POST "$gateway/commands/commands/$command_id/ack"
 api GET "$card"
 jq -e '.dose == 0 and has("pendingCommandId") and .pendingCommandId == null' <<<"$response" >/dev/null
 run_compose ps
