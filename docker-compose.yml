@@ -1,0 +1,47 @@
+name: dayz-radiation-checkpoint
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: radiation
+      POSTGRES_USER: demo
+      POSTGRES_PASSWORD: local_demo
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U demo -d radiation"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    networks: [radiation]
+  doses:
+    build: ./doses
+    ports: ["127.0.0.1:8081:8080"]
+    environment:
+      ConnectionStrings__Store: Host=db;Database=radiation;Username=demo;Password=local_demo
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [radiation]
+  commands:
+    build: ./commands
+    ports: ["127.0.0.1:8082:8080"]
+    environment:
+      ConnectionStrings__Store: Host=db;Database=radiation;Username=demo;Password=local_demo
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [radiation]
+  admin:
+    build: ./admin
+    ports: ["127.0.0.1:8083:8080"]
+    environment:
+      Services__doses: http://doses:8080
+      Services__commands: http://commands:8080
+    depends_on: [doses, commands]
+    networks: [radiation]
+networks:
+  radiation:
+volumes:
+  db_data:
