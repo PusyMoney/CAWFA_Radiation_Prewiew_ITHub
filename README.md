@@ -8,10 +8,10 @@
 
 ## Запуск
 
-Для запуска нужны Git и Docker с поддержкой Linux-контейнеров. В первой команде замените `URL_РЕПОЗИТОРИЯ` на HTTPS-адрес проекта на GitHub.
+Для запуска нужны Git и Docker с поддержкой Linux-контейнеров.
 
 ```bash
-git clone "URL_РЕПОЗИТОРИЯ" microservices-project
+git clone https://github.com/PusyMoney/CAWFA_Radiation_Prewiew_ITHub.git microservices-project
 cd microservices-project
 docker-compose up --build
 ```
