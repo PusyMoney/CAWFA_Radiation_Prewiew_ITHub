@@ -51,7 +51,7 @@ docker compose ps
 ```bash
 curl -fsS -X PUT http://127.0.0.1:8080/doses/players/42/dose -H 'Content-Type: application/json' -d '{"value":37.5}'
 curl -fsS http://127.0.0.1:8080/admin/players/42
-curl -fsS -X POST http://127.0.0.1:8080/admin/players/42/reset
+curl -fsS -X POST -d '' http://127.0.0.1:8080/admin/players/42/reset
 curl -fsS http://127.0.0.1:8080/commands/players/42/pending
 docker compose down
 docker compose up -d
@@ -59,7 +59,7 @@ docker compose up -d
 curl -fsS http://127.0.0.1:8080/admin/players/42
 curl -fsS -X PUT http://127.0.0.1:8080/doses/players/42/dose -H 'Content-Type: application/json' -d '{"value":0}'
 # Подставьте commandId из ответа очереди.
-curl -i -X POST http://127.0.0.1:8080/commands/commands/COMMAND_ID/ack
+curl -i -X POST -d '' http://127.0.0.1:8080/commands/commands/COMMAND_ID/ack
 curl -fsS http://127.0.0.1:8080/admin/players/42
 ```
 

@@ -54,7 +54,7 @@ run_compose ps
 api PUT "$dose" -H 'Content-Type: application/json' -d '{"value":37.5}'
 api GET "$card"
 jq -e '.dose == 37.5' <<<"$response" >/dev/null
-api POST "$card/reset"
+api POST "$card/reset" -d ''
 command_id=$(jq -er '.commandId | select(type == "number" and . > 0)' <<<"$response")
 api GET "$pending"
 jq -e --argjson id "$command_id" '.commandId == $id' <<<"$response" >/dev/null
@@ -66,7 +66,7 @@ api GET "$card"
 jq -e --argjson id "$command_id" '.dose == 37.5 and .pendingCommandId == $id' <<<"$response" >/dev/null
 
 api PUT "$dose" -H 'Content-Type: application/json' -d '{"value":0}'
-api POST "$gateway/commands/commands/$command_id/ack"
+api POST "$gateway/commands/commands/$command_id/ack" -d ''
 api GET "$card"
 jq -e '.dose == 0 and has("pendingCommandId") and .pendingCommandId == null' <<<"$response" >/dev/null
 run_compose ps
