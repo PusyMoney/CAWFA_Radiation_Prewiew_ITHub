@@ -1,126 +1,148 @@
 + docker compose up --build -d
  Image postgres:16 Pulling 
  Image nginx:1.28-alpine Pulling 
- 589002ba0eae Pulling fs layer 0B
- 44fa0a5a779f Pulling fs layer 0B
- 98104829f3fe Pulling fs layer 0B
+ e914c6e98e37 Pulling fs layer 0B
+ 1d9cbdb003be Pulling fs layer 0B
  0151c82f84a9 Pulling fs layer 0B
  8f7c784e2471 Pulling fs layer 0B
  d631a49fb4f7 Pulling fs layer 0B
- 1d9cbdb003be Pulling fs layer 0B
- e914c6e98e37 Pulling fs layer 0B
- 40748add9f4f Pulling fs layer 0B
- cfa3776983f1 Pulling fs layer 0B
+ 44fa0a5a779f Pulling fs layer 0B
+ 589002ba0eae Pulling fs layer 0B
+ 98104829f3fe Pulling fs layer 0B
  e91b6b814ba6 Pulling fs layer 0B
- 46e4f78fd254 Pulling fs layer 0B
- 9be9d0609035 Pulling fs layer 0B
- 111f378001d9 Pulling fs layer 0B
- 72bd85048465 Pulling fs layer 0B
  cc2ed79b34db Pulling fs layer 0B
  34ff39ac908b Pulling fs layer 0B
- 3b9319a24e33 Pulling fs layer 0B
- 91d82016f303 Pulling fs layer 0B
+ 9be9d0609035 Pulling fs layer 0B
  c362828e9ca3 Pulling fs layer 0B
+ cfa3776983f1 Pulling fs layer 0B
+ 91d82016f303 Pulling fs layer 0B
+ 72bd85048465 Pulling fs layer 0B
+ 46e4f78fd254 Pulling fs layer 0B
+ 3b9319a24e33 Pulling fs layer 0B
  1be8baae3c53 Pulling fs layer 0B
+ 111f378001d9 Pulling fs layer 0B
+ 40748add9f4f Pulling fs layer 0B
+ 8f7c784e2471 Download complete 0B
+ cc2ed79b34db Download complete 0B
  98104829f3fe Download complete 0B
+ 1d9cbdb003be Downloading 1.834MB
+ 0151c82f84a9 Downloading 3.146MB
+ e91b6b814ba6 Downloading 4.194MB
+ e914c6e98e37 Download complete 0B
+ 40748add9f4f Downloading 2.097MB
+ 111f378001d9 Downloading 4.194MB
+ 9be9d0609035 Downloading 116B
+ c362828e9ca3 Downloading 1.049MB
+ 91d82016f303 Downloading 6.101kB
+ 1be8baae3c53 Downloading 1.329kB
+ cfa3776983f1 Downloading 184B
+ d631a49fb4f7 Download complete 0B
  44fa0a5a779f Download complete 0B
  589002ba0eae Downloading 3.862MB
- 0151c82f84a9 Downloading 8.389MB
- d631a49fb4f7 Download complete 0B
- 34ff39ac908b Download complete 0B
- 1d9cbdb003be Downloading 1.834MB
- 8f7c784e2471 Download complete 0B
- cfa3776983f1 Download complete 0B
- e91b6b814ba6 Downloading 3.146MB
- 40748add9f4f Downloading 10.49MB
- 9be9d0609035 Download complete 0B
- e914c6e98e37 Download complete 0B
- 72bd85048465 Download complete 0B
- cc2ed79b34db Download complete 0B
- 91d82016f303 Download complete 0B
- 1be8baae3c53 Download complete 0B
- e91b6b814ba6 Downloading 6.443MB
- 40748add9f4f Downloading 15.73MB
- f2baa5b25d86 Download complete 0B
- 111f378001d9 Downloading 4.194MB
+ 34ff39ac908b Downloading 164B
+ 91d82016f303 Downloading 6.101kB
  589002ba0eae Download complete 0B
- 0151c82f84a9 Downloading 14.68MB
- c362828e9ca3 Download complete 0B
  1d9cbdb003be Download complete 0B
- 46e4f78fd254 Download complete 0B
- 3b9319a24e33 Downloading 5.243MB
+ 0151c82f84a9 Downloading 20.25MB
+ 72bd85048465 Download complete 0B
+ 1be8baae3c53 Download complete 0B
+ cfa3776983f1 Download complete 0B
+ e91b6b814ba6 Downloading 6.443MB
+ 40748add9f4f Downloading 18.87MB
+ 111f378001d9 Downloading 8.204MB
+ 9be9d0609035 Download complete 0B
+ c362828e9ca3 Download complete 0B
+ 46e4f78fd254 Downloading 1.258MB
+ 3b9319a24e33 Downloading 13.63MB
+ 589002ba0eae Extracting 1B
+ e91b6b814ba6 Downloading 6.443MB
+ 40748add9f4f Downloading 24.12MB
+ 0151c82f84a9 Downloading 20.25MB
+ 111f378001d9 Downloading 8.204MB
+ 46e4f78fd254 Downloading 1.258MB
+ 3b9319a24e33 Downloading 17.83MB
+ 34ff39ac908b Downloading 164B
+ 91d82016f303 Download complete 0B
  589002ba0eae Extracting 1B
  0151c82f84a9 Downloading 20.25MB
- 3b9319a24e33 Downloading 13.63MB
- 8654f8d1249e Download complete 0B
  e91b6b814ba6 Download complete 0B
- 40748add9f4f Downloading 26.21MB
- 111f378001d9 Downloading 8.204MB
- 7aa47411d7c7 Downloading 52.15kB
- 589002ba0eae Extracting 1B
- 0151c82f84a9 Downloading 20.25MB
- 40748add9f4f Downloading 26.21MB
- 111f378001d9 Downloading 8.204MB
- 7aa47411d7c7 Downloading 52.15kB
- 3b9319a24e33 Downloading 13.63MB
- 589002ba0eae Extracting 1B
- 7aa47411d7c7 Download complete 0B
- 3b9319a24e33 Downloading 31.46MB
  40748add9f4f Downloading 29.84MB
- 636bc81cf18f Downloading 6.064MB
- 111f378001d9 Download complete 0B
+ 46e4f78fd254 Download complete 0B
+ 3b9319a24e33 Downloading 50.33MB
+ 34ff39ac908b Download complete 0B
+ 589002ba0eae Extracting 1B
  0151c82f84a9 Download complete 0B
- 589002ba0eae Extracting 1B
  40748add9f4f Downloading 29.84MB
- 636bc81cf18f Downloading 6.064MB
- 3b9319a24e33 Downloading 54.53MB
- 589002ba0eae Extracting 1B
- 40748add9f4f Download complete 0B
- 636bc81cf18f Download complete 0B
- 3b9319a24e33 Downloading 69.21MB
+ 111f378001d9 Download complete 0B
+ 3b9319a24e33 Downloading 81.79MB
  589002ba0eae Pull complete 0B
+ 3b9319a24e33 Downloading 116.4MB
+ 40748add9f4f Download complete 0B
  1d9cbdb003be Extracting 1B
  40748add9f4f Extracting 1B
- 3b9319a24e33 Downloading 91.23MB
- e914c6e98e37 Pull complete 0B
+ 636bc81cf18f Downloading 6.064MB
+ 7aa47411d7c7 Downloading 52.15kB
+ 3b9319a24e33 Downloading 119.1MB
+ f2baa5b25d86 Downloading 21.29kB
+ 8654f8d1249e Downloading 885.9kB
+ 1d9cbdb003be Extracting 1B
+ 40748add9f4f Extracting 1B
+ f2baa5b25d86 Downloading 21.29kB
+ 8654f8d1249e Downloading 885.9kB
+ 7aa47411d7c7 Downloading 52.15kB
+ 3b9319a24e33 Downloading 119.1MB
+ 636bc81cf18f Downloading 6.064MB
+ 1d9cbdb003be Extracting 1B
+ 40748add9f4f Extracting 1B
+ f2baa5b25d86 Downloading 21.29kB
+ 8654f8d1249e Downloading 885.9kB
+ 7aa47411d7c7 Downloading 52.15kB
+ 3b9319a24e33 Downloading 119.1MB
+ 636bc81cf18f Downloading 6.064MB
+ 40748add9f4f Extracting 1B
+ 7aa47411d7c7 Downloading 52.15kB
+ 3b9319a24e33 Downloading 119.1MB
+ 636bc81cf18f Downloading 6.064MB
+ f2baa5b25d86 Downloading 21.29kB
+ 8654f8d1249e Downloading 885.9kB
  1d9cbdb003be Pull complete 0B
  40748add9f4f Extracting 1B
- 3b9319a24e33 Downloading 114.3MB
- 98104829f3fe Pull complete 0B
- 44fa0a5a779f Pull complete 0B
- d631a49fb4f7 Pull complete 0B
+ 8654f8d1249e Downloading 885.9kB
+ 636bc81cf18f Downloading 6.064MB
+ 7aa47411d7c7 Downloading 52.15kB
+ 3b9319a24e33 Downloading 119.1MB
+ 40748add9f4f Extracting 1B
+ 7aa47411d7c7 Downloading 52.15kB
+ 3b9319a24e33 Downloading 119.1MB
+ 636bc81cf18f Downloading 6.064MB
+ f2baa5b25d86 Download complete 0B
+ 40748add9f4f Extracting 1B
+ 8654f8d1249e Download complete 0B
  8f7c784e2471 Pull complete 0B
- 0151c82f84a9 Extracting 1B
- 40748add9f4f Extracting 1B
- 3b9319a24e33 Downloading 119.1MB
- 0151c82f84a9 Extracting 1B
- 40748add9f4f Extracting 1B
- 3b9319a24e33 Downloading 119.1MB
- 0151c82f84a9 Extracting 1B
- 40748add9f4f Extracting 1B
- 3b9319a24e33 Downloading 119.1MB
- 0151c82f84a9 Extracting 1B
- 40748add9f4f Extracting 1B
- 3b9319a24e33 Downloading 119.1MB
- 0151c82f84a9 Extracting 1B
- 40748add9f4f Extracting 1B
- 3b9319a24e33 Downloading 119.1MB
- 0151c82f84a9 Extracting 1B
- 40748add9f4f Extracting 1B
- 3b9319a24e33 Downloading 119.1MB
- 40748add9f4f Extracting 1B
- 0151c82f84a9 Pull complete 0B
+ 98104829f3fe Pull complete 0B
+ 7aa47411d7c7 Download complete 0B
  3b9319a24e33 Download complete 0B
- Image nginx:1.28-alpine Pulled 
+ 636bc81cf18f Download complete 0B
+ e914c6e98e37 Pull complete 0B
+ d631a49fb4f7 Pull complete 0B
+ 44fa0a5a779f Pull complete 0B
+ 0151c82f84a9 Extracting 1B
  40748add9f4f Extracting 1B
+ 0151c82f84a9 Extracting 1B
+ 0151c82f84a9 Extracting 1B
  1be8baae3c53 Pull complete 0B
  e91b6b814ba6 Extracting 1B
  40748add9f4f Pull complete 0B
- 46e4f78fd254 Pull complete 0B
+ 0151c82f84a9 Pull complete 0B
+ Image nginx:1.28-alpine Pulled 
  e91b6b814ba6 Pull complete 0B
+ 46e4f78fd254 Pull complete 0B
  111f378001d9 Extracting 1B
- 9be9d0609035 Pull complete 0B
+ 111f378001d9 Extracting 1B
+ 111f378001d9 Extracting 1B
+ 111f378001d9 Extracting 1B
  72bd85048465 Pull complete 0B
+ 9be9d0609035 Pull complete 0B
  c362828e9ca3 Pull complete 0B
  111f378001d9 Pull complete 0B
  3b9319a24e33 Extracting 1B
@@ -139,16 +161,12 @@
  3b9319a24e33 Extracting 2B
  3b9319a24e33 Extracting 2B
  3b9319a24e33 Extracting 2B
- 3b9319a24e33 Extracting 2B
- 3b9319a24e33 Extracting 2B
- 3b9319a24e33 Extracting 2B
- 34ff39ac908b Pull complete 0B
- cfa3776983f1 Pull complete 0B
- 34ff39ac908b Pull complete 0B
- cfa3776983f1 Pull complete 0B
  cc2ed79b34db Pull complete 0B
+ cfa3776983f1 Extracting 1B
  91d82016f303 Pull complete 0B
+ 34ff39ac908b Pull complete 0B
  3b9319a24e33 Pull complete 0B
+ cfa3776983f1 Pull complete 0B
  Image postgres:16 Pulled 
  Image dayz-radiation-checkpoint-doses Building 
  Image dayz-radiation-checkpoint-commands Building 
@@ -162,128 +180,127 @@
 #2 DONE 0.1s
 
 #3 [doses internal] load build definition from Dockerfile
-#3 transferring dockerfile: 335B 0.0s done
+#3 transferring dockerfile: 335B done
 #3 DONE 0.1s
 
 #4 [admin internal] load build definition from Dockerfile
-#4 transferring dockerfile: 335B 0.0s done
+#4 transferring dockerfile: 347B done
 #4 DONE 0.1s
 
-#5 [commands internal] load metadata for mcr.microsoft.com/dotnet/sdk:8.0
-#5 DONE 0.1s
+#5 [doses internal] load metadata for mcr.microsoft.com/dotnet/sdk:8.0
+#5 DONE 0.4s
 
 #6 [admin internal] load metadata for mcr.microsoft.com/dotnet/aspnet:8.0
-#6 DONE 0.2s
+#6 DONE 0.3s
 
 #7 [doses internal] load .dockerignore
 #7 transferring context: 2B done
-#7 DONE 0.0s
+#7 DONE 0.2s
 
-#8 [commands internal] load .dockerignore
+#8 [admin internal] load .dockerignore
 #8 transferring context: 2B done
-#8 DONE 0.0s
+#8 DONE 0.2s
 
-#9 [admin internal] load .dockerignore
+#9 [commands internal] load .dockerignore
 #9 transferring context: 2B done
-#9 DONE 0.0s
+#9 DONE 0.2s
 
-#10 [admin stage-1 1/3] FROM mcr.microsoft.com/dotnet/aspnet:8.0@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520
-#10 resolve mcr.microsoft.com/dotnet/aspnet:8.0@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520 0.0s done
+#10 [commands build 1/6] FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5
+#10 resolve mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5 0.0s done
 #10 ...
 
 #11 [admin internal] load build context
-#11 transferring context: 2.09kB done
-#11 DONE 0.0s
+#11 transferring context: 2.21kB done
+#11 DONE 0.1s
 
 #12 [doses internal] load build context
-#12 transferring context: 1.42kB done
-#12 DONE 0.0s
+#12 transferring context: 2.26kB done
+#12 DONE 0.1s
 
 #13 [commands internal] load build context
 #13 transferring context: 1.72kB done
-#13 DONE 0.0s
+#13 DONE 0.1s
 
-#10 [admin stage-1 1/3] FROM mcr.microsoft.com/dotnet/aspnet:8.0@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520
-#10 sha256:0d099b7bcd26c8f44b1081014a338185b56ab5250e2198dad6e72b4ee4788c84 168B / 168B 0.0s done
-#10 sha256:0d099b7bcd26c8f44b1081014a338185b56ab5250e2198dad6e72b4ee4788c84 168B / 168B 0.0s done
-#10 sha256:f26de69052514f28f47b02cad86c0e05a2955b40ccf54f92c9b5c5babde4cecd 3.37kB / 3.37kB 0.0s done
-#10 sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 14.68MB / 33.15MB 0.2s
-#10 sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 33.15MB / 33.15MB 0.3s
-#10 sha256:3dbd850ecee8cd370064dda536d7705d29666852c322ccfc7bbc1e6876b56f31 11.46MB / 11.46MB 0.2s done
-#10 sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 14.68MB / 19.18MB 0.2s
-#10 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 17.83MB / 28.25MB 0.2s
-#10 sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 19.18MB / 19.18MB 0.3s
-#10 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 28.25MB / 28.25MB 0.3s
-#10 sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 19.18MB / 19.18MB 0.7s done
-#10 sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 33.15MB / 33.15MB 0.7s done
-#10 sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 19.18MB / 19.18MB 0.7s done
-#10 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 28.25MB / 28.25MB 0.7s done
-#10 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3
-#10 ...
+#10 [doses build 1/6] FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5
+#10 sha256:4e3c5ad781837cec17fc44f52d91c735bd8345a7abfa23934c78e8ebdcced04d 2.75kB / 2.75kB 0.1s done
+#10 sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 3.15MB / 17.45MB 0.2s
+#10 sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069 17.68MB / 17.68MB 0.3s
+#10 sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 0B / 31.91MB 0.2s
+#10 sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 0B / 182.55MB 0.2s
+#10 sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 23.07MB / 31.91MB 0.3s
+#10 sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 25.17MB / 182.55MB 0.3s
+#10 sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 17.45MB / 17.45MB 0.4s done
+#10 sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 31.91MB / 31.91MB 0.5s
+#10 sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 37.75MB / 182.55MB 0.5s
+#10 sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 17.45MB / 17.45MB 0.4s done
+#10 sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069 17.68MB / 17.68MB 0.6s done
+#10 sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 31.91MB / 31.91MB 0.6s done
+#10 sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 85.98MB / 182.55MB 0.6s
+#10 sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 119.54MB / 182.55MB 0.8s
+#10 sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 159.38MB / 182.55MB 0.9s
+#10 sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 174.06MB / 182.55MB 1.1s
+#10 sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 182.55MB / 182.55MB 2.0s done
+#10 DONE 2.9s
 
-#14 [admin build 1/6] FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5
-#14 resolve mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5 0.0s done
-#14 sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 17.45MB / 17.45MB 0.5s done
-#14 sha256:4e3c5ad781837cec17fc44f52d91c735bd8345a7abfa23934c78e8ebdcced04d 2.75kB / 2.75kB 0.0s done
-#14 sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069 17.68MB / 17.68MB 0.4s done
-#14 sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 182.55MB / 182.55MB 1.8s done
-#14 sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 31.91MB / 31.91MB 0.4s done
-#14 DONE 2.7s
+#14 [commands stage-1 1/3] FROM mcr.microsoft.com/dotnet/aspnet:8.0@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520
+#14 resolve mcr.microsoft.com/dotnet/aspnet:8.0@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520 0.0s done
+#14 sha256:0d099b7bcd26c8f44b1081014a338185b56ab5250e2198dad6e72b4ee4788c84 168B / 168B 0.1s done
+#14 sha256:f26de69052514f28f47b02cad86c0e05a2955b40ccf54f92c9b5c5babde4cecd 3.37kB / 3.37kB 0.1s done
+#14 sha256:3dbd850ecee8cd370064dda536d7705d29666852c322ccfc7bbc1e6876b56f31 11.46MB / 11.46MB 0.7s done
+#14 sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 33.15MB / 33.15MB 0.7s done
+#14 sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 19.18MB / 19.18MB 0.6s done
+#14 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 28.25MB / 28.25MB 0.6s done
+#14 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 2.0s done
+#14 extracting sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805
+#14 extracting sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 0.2s done
+#14 extracting sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 0.2s done
+#14 extracting sha256:f26de69052514f28f47b02cad86c0e05a2955b40ccf54f92c9b5c5babde4cecd done
+#14 extracting sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f
+#14 extracting sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 0.3s done
+#14 extracting sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 0.3s done
+#14 extracting sha256:0d099b7bcd26c8f44b1081014a338185b56ab5250e2198dad6e72b4ee4788c84 done
+#14 extracting sha256:3dbd850ecee8cd370064dda536d7705d29666852c322ccfc7bbc1e6876b56f31 0.1s done
+#14 extracting sha256:3dbd850ecee8cd370064dda536d7705d29666852c322ccfc7bbc1e6876b56f31 0.1s done
+#14 DONE 3.5s
 
-#10 [commands stage-1 1/3] FROM mcr.microsoft.com/dotnet/aspnet:8.0@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520
-#10 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 1.8s done
-#10 extracting sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805
-#10 extracting sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 0.3s done
-#10 extracting sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 0.3s done
-#10 extracting sha256:f26de69052514f28f47b02cad86c0e05a2955b40ccf54f92c9b5c5babde4cecd done
-#10 extracting sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f
-#10 extracting sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 0.4s done
-#10 extracting sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 0.4s done
-#10 extracting sha256:0d099b7bcd26c8f44b1081014a338185b56ab5250e2198dad6e72b4ee4788c84 done
-#10 extracting sha256:3dbd850ecee8cd370064dda536d7705d29666852c322ccfc7bbc1e6876b56f31
-#10 extracting sha256:3dbd850ecee8cd370064dda536d7705d29666852c322ccfc7bbc1e6876b56f31 0.2s done
-#10 extracting sha256:3dbd850ecee8cd370064dda536d7705d29666852c322ccfc7bbc1e6876b56f31 0.2s done
-#10 DONE 3.6s
-
-#14 [admin build 1/6] FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5
-#14 extracting sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1
-#14 extracting sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 0.8s done
-#14 extracting sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 0.8s done
-#14 extracting sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698
-#14 extracting sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 2.6s done
-#14 extracting sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 2.6s done
-#14 extracting sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069
-#14 extracting sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069 0.2s done
-#14 extracting sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069 0.2s done
-#14 extracting sha256:4e3c5ad781837cec17fc44f52d91c735bd8345a7abfa23934c78e8ebdcced04d 0.1s done
-#14 extracting sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc
-#14 extracting sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 0.3s done
-#14 extracting sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 0.3s done
-#14 DONE 6.7s
+#10 [commands build 1/6] FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5
+#10 extracting sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1
+#10 extracting sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 0.6s done
+#10 extracting sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 0.6s done
+#10 extracting sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698
+#10 extracting sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 2.6s done
+#10 extracting sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 2.6s done
+#10 extracting sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069 0.1s done
+#10 extracting sha256:4e3c5ad781837cec17fc44f52d91c735bd8345a7abfa23934c78e8ebdcced04d 0.1s done
+#10 extracting sha256:4e3c5ad781837cec17fc44f52d91c735bd8345a7abfa23934c78e8ebdcced04d 0.1s done
+#10 extracting sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc
+#10 extracting sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 0.3s done
+#10 extracting sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 0.3s done
+#10 DONE 6.5s
 
 #15 [commands build 2/6] WORKDIR /src
 #15 ...
 
 #16 [commands stage-1 2/3] WORKDIR /app
-#16 DONE 5.8s
+#16 DONE 6.7s
 
 #15 [commands build 2/6] WORKDIR /src
-#15 DONE 5.2s
+#15 DONE 4.8s
 
-#17 [doses build 3/6] COPY Service.csproj .
+#17 [admin build 3/6] COPY Service.csproj .
 #17 DONE 0.0s
 
-#18 [admin build 3/6] COPY Service.csproj .
+#18 [doses build 3/6] COPY Service.csproj .
 #18 DONE 0.0s
 
-#19 [commands build 4/6] RUN dotnet restore
-#19 0.937   Determining projects to restore...
+#19 [doses build 4/6] RUN dotnet restore
+#19 1.231   Determining projects to restore...
 #19 ...
 
 #20 [admin build 4/6] RUN dotnet restore
-#20 0.929   Determining projects to restore...
-#20 1.367   Restored /src/Service.csproj (in 78 ms).
-#20 DONE 1.4s
+#20 1.212   Determining projects to restore...
+#20 1.591   Restored /src/Service.csproj (in 67 ms).
+#20 DONE 1.9s
 
 #21 [admin build 5/6] COPY Program.cs .
 #21 DONE 0.0s
@@ -292,8 +309,8 @@
 #22 ...
 
 #19 [doses build 4/6] RUN dotnet restore
-#19 3.248   Restored /src/Service.csproj (in 1.96 sec).
-#19 DONE 3.3s
+#19 2.335   Restored /src/Service.csproj (in 795 ms).
+#19 DONE 2.4s
 
 #23 [commands build 4/6] RUN dotnet restore
 #23 CACHED
@@ -301,90 +318,77 @@
 #24 [commands build 3/6] COPY Service.csproj .
 #24 CACHED
 
-#25 [doses build 5/6] COPY Program.cs .
+#25 [commands build 5/6] COPY Program.cs .
 #25 DONE 0.0s
 
-#26 [commands build 5/6] COPY Program.cs .
+#26 [doses build 5/6] COPY Program.cs .
 #26 DONE 0.0s
 
 #27 [commands build 6/6] RUN dotnet publish --no-restore -c Release -o /app
-#27 ...
+#27 4.394   Service -> /src/bin/Release/net8.0/Service.dll
+#27 4.438   Service -> /app/
+#27 DONE 4.5s
 
 #22 [admin build 6/6] RUN dotnet publish --no-restore -c Release -o /app
-#22 4.075   Service -> /src/bin/Release/net8.0/Service.dll
-#22 4.123   Service -> /app/
-#22 DONE 4.2s
+#22 5.113   Service -> /src/bin/Release/net8.0/Service.dll
+#22 5.162   Service -> /app/
+#22 DONE 5.3s
 
 #28 [doses build 6/6] RUN dotnet publish --no-restore -c Release -o /app
-#28 ...
+#28 4.698   Service -> /src/bin/Release/net8.0/Service.dll
+#28 4.741   Service -> /app/
+#28 DONE 4.8s
 
 #29 [admin stage-1 3/3] COPY --from=build /app .
 #29 DONE 0.0s
 
-#30 [admin] exporting to image
-#30 exporting layers 0.1s done
-#30 exporting manifest sha256:af7fb886910bd604c6e13e878e2d026b2f8e2d8472b3bc6cf479685dc3c1b09b done
-#30 exporting config sha256:481c07c2569d4c37fd29684c9ab3a4f9626cebd3ba8672d8bf431160ea6f635a done
-#30 exporting attestation manifest sha256:c90545395e405b8e6b05fcd45a238bd8fab0000673626045d517c03f2c0963b7 0.0s done
-#30 exporting manifest list sha256:03ec626d173964c27bf146c9cc1906650816190854c825eb269e514b0d3b03d5 done
-#30 naming to docker.io/library/dayz-radiation-checkpoint-admin:latest done
-#30 unpacking to docker.io/library/dayz-radiation-checkpoint-admin:latest 0.0s done
-#30 DONE 0.2s
+#30 [commands stage-1 3/3] COPY --from=build /app .
+#30 DONE 0.1s
 
-#27 [commands build 6/6] RUN dotnet publish --no-restore -c Release -o /app
-#27 ...
+#31 [admin] exporting to image
+#31 exporting layers 0.0s done
+#31 exporting manifest sha256:09531e6246e7b2420b6237eeb22f975f340691f173214e594d89a3cb156b4479 done
+#31 exporting config sha256:3341a9450fc16f9762ede6d1d82ba5a22f337d95c1ea3f0985e4976dcbca6052 done
+#31 exporting attestation manifest sha256:75bb443a4d5a184a33b1205a9dc7ac06a557d3c0c8821446e8762362c9aa383c 0.0s done
+#31 exporting manifest list sha256:b898ab82503740e4a88e9faee073f74e31410f181fa126bb19613418a7ed7078 done
+#31 naming to docker.io/library/dayz-radiation-checkpoint-admin:latest done
+#31 unpacking to docker.io/library/dayz-radiation-checkpoint-admin:latest 0.0s done
+#31 DONE 0.1s
 
-#31 [admin] resolving provenance for metadata file
-#31 DONE 0.0s
-
-#28 [doses build 6/6] RUN dotnet publish --no-restore -c Release -o /app
-#28 ...
-
-#27 [commands build 6/6] RUN dotnet publish --no-restore -c Release -o /app
-#27 4.827   Service -> /src/bin/Release/net8.0/Service.dll
-#27 4.871   Service -> /app/
-#27 DONE 4.9s
-
-#28 [doses build 6/6] RUN dotnet publish --no-restore -c Release -o /app
-#28 4.927   Service -> /src/bin/Release/net8.0/Service.dll
-#28 4.984   Service -> /app/
-#28 DONE 5.1s
-
-#32 [commands stage-1 3/3] COPY --from=build /app .
+#32 [doses stage-1 3/3] COPY --from=build /app .
 #32 DONE 0.0s
 
-#33 [doses stage-1 3/3] COPY --from=build /app .
+#33 [admin] resolving provenance for metadata file
 #33 DONE 0.0s
 
 #34 [commands] exporting to image
 #34 exporting layers 0.1s done
-#34 exporting manifest sha256:06c1697657a5c254cfae2bf911d10d1fc54e351484d80492c02f5142283e48c5 done
-#34 exporting config sha256:e2b359f5f000451e98898e1012c6ea4c983fa6a7d884f7474be3f678f0caeea1 done
-#34 exporting attestation manifest sha256:843882ebefdf54c9dee1398f26055ac84ea0998284dd77aab8e250fc1de636d9 0.0s done
-#34 exporting manifest list sha256:cc994b553ef96dad77aada5752062bac7dc80f1e11ad2ff7d68791628babc362 0.0s done
+#34 exporting manifest sha256:6e9da164ba6fbaf68634ede6f19f74177c267a83b06358d5c082ec30303fc519 done
+#34 exporting config sha256:76d9a5f071fbea9d1a6bb35dbacb9c55efa43091a00985dcc1be2969ec56bb1d done
+#34 exporting attestation manifest sha256:6d1376a1487ef613c4bec439e392993ac56dcb6cf8f333f80aac598a7a384047 done
+#34 exporting manifest list sha256:61f6fcb60f7518914791e328a75fd16c2e3db38497b11f822710ae9b92717b68 0.0s done
 #34 naming to docker.io/library/dayz-radiation-checkpoint-commands:latest done
-#34 unpacking to docker.io/library/dayz-radiation-checkpoint-commands:latest
 #34 unpacking to docker.io/library/dayz-radiation-checkpoint-commands:latest 0.0s done
 #34 DONE 0.2s
 
-#35 [doses] exporting to image
-#35 exporting layers 0.1s done
-#35 exporting manifest sha256:8c5ed5a1ebb7b06ff03b0186db117d57b5d0e011fae40e4379593c6a7d5a1a2b done
-#35 exporting config sha256:d981a303fa31f4e2a688358304460b01d33199dbf0b7fc96b4794e483185bda3 done
-#35 exporting attestation manifest sha256:75244c94606de22422e7cf4830dbaf910dd98bf344965cfe267b7686c919fce4 0.0s done
-#35 exporting manifest list sha256:e9325f6ad710bffc5829ba2335c4a38be312303779168ed14fcbfd350f598827 0.0s done
-#35 naming to docker.io/library/dayz-radiation-checkpoint-doses:latest done
-#35 unpacking to docker.io/library/dayz-radiation-checkpoint-doses:latest 0.0s done
-#35 DONE 0.2s
+#35 [commands] resolving provenance for metadata file
+#35 DONE 0.0s
 
-#36 [commands] resolving provenance for metadata file
-#36 DONE 0.0s
+#36 [doses] exporting to image
+#36 exporting layers 0.1s done
+#36 exporting manifest sha256:0ed2b2855d7ee39a32c25f11e945d3a4a171c51055f82bfedd8aed6e3807af4c done
+#36 exporting config sha256:e13d2fe308160ca138060adf946a88602b75a8f1b00d9b7a72d9379a7e91cbfc done
+#36 exporting attestation manifest sha256:8de1f64cb6a2b5371778646a89d2d885c4950404c4065261d48c826ace8e44a9 done
+#36 exporting manifest list sha256:0d2f166d6c7d0f67a03b8598205a517fdd45602c1ba4087218ae409d6b211da1 done
+#36 naming to docker.io/library/dayz-radiation-checkpoint-doses:latest done
+#36 unpacking to docker.io/library/dayz-radiation-checkpoint-doses:latest 0.0s done
+#36 DONE 0.2s
 
 #37 [doses] resolving provenance for metadata file
 #37 DONE 0.0s
  Image dayz-radiation-checkpoint-commands Built 
- Image dayz-radiation-checkpoint-admin Built 
  Image dayz-radiation-checkpoint-doses Built 
+ Image dayz-radiation-checkpoint-admin Built 
  Network dayz-radiation-checkpoint_radiation Creating 
  Network dayz-radiation-checkpoint_radiation Created 
  Volume dayz-radiation-checkpoint_db_data Creating 
@@ -393,8 +397,8 @@
  Container dayz-radiation-checkpoint-db-1 Created 
  Container dayz-radiation-checkpoint-commands-1 Creating 
  Container dayz-radiation-checkpoint-doses-1 Creating 
- Container dayz-radiation-checkpoint-doses-1 Created 
  Container dayz-radiation-checkpoint-commands-1 Created 
+ Container dayz-radiation-checkpoint-doses-1 Created 
  Container dayz-radiation-checkpoint-admin-1 Creating 
  Container dayz-radiation-checkpoint-admin-1 Created 
  Container dayz-radiation-checkpoint-gateway-1 Creating 
@@ -404,9 +408,9 @@
  Container dayz-radiation-checkpoint-db-1 Waiting 
  Container dayz-radiation-checkpoint-db-1 Waiting 
  Container dayz-radiation-checkpoint-db-1 Healthy 
- Container dayz-radiation-checkpoint-doses-1 Starting 
  Container dayz-radiation-checkpoint-db-1 Healthy 
  Container dayz-radiation-checkpoint-commands-1 Starting 
+ Container dayz-radiation-checkpoint-doses-1 Starting 
  Container dayz-radiation-checkpoint-commands-1 Started 
  Container dayz-radiation-checkpoint-doses-1 Started 
  Container dayz-radiation-checkpoint-admin-1 Starting 
@@ -415,19 +419,32 @@
  Container dayz-radiation-checkpoint-gateway-1 Started 
 + docker compose ps
 NAME                                   IMAGE                                COMMAND                  SERVICE    CREATED         STATUS                   PORTS
-dayz-radiation-checkpoint-admin-1      dayz-radiation-checkpoint-admin      "dotnet Service.dll"     admin      5 seconds ago   Up 1 second              
+dayz-radiation-checkpoint-admin-1      dayz-radiation-checkpoint-admin      "dotnet Service.dll"     admin      5 seconds ago   Up Less than a second    8080/tcp
 dayz-radiation-checkpoint-commands-1   dayz-radiation-checkpoint-commands   "dotnet Service.dll"     commands   5 seconds ago   Up 1 second              
 dayz-radiation-checkpoint-db-1         postgres:16                          "docker-entrypoint.s…"   db         5 seconds ago   Up 4 seconds (healthy)   5432/tcp
 dayz-radiation-checkpoint-doses-1      dayz-radiation-checkpoint-doses      "dotnet Service.dll"     doses      5 seconds ago   Up 1 second              
 dayz-radiation-checkpoint-gateway-1    nginx:1.28-alpine                    "/docker-entrypoint.…"   gateway    5 seconds ago   Up Less than a second    127.0.0.1:8080->80/tcp
-+ curl -fsS -X PUT http://127.0.0.1:8080/doses/players/1796829219388208/dose -H Content-Type: application/json -d {"value":37.5}
++ curl -sS -X POST http://127.0.0.1:8080/doses/players/1796831193506938/dose -H Content-Type: application/json -d {"value":12}
+HTTP 201
+{"value":12}
++ curl -sS -X POST http://127.0.0.1:8080/doses/players/1796831193506938/dose -H Content-Type: application/json -d {"value":99}
+HTTP 409
+
++ curl -sS -X GET http://127.0.0.1:8080/doses/players/1796831193506938/dose 
+HTTP 200
+{"value":12}
++ curl -sS -X PUT http://127.0.0.1:8080/doses/players/1796831193506938/dose -H Content-Type: application/json -d {"value":37.5}
+HTTP 200
 {"value":37.5}
-+ curl -fsS -X GET http://127.0.0.1:8080/admin/players/1796829219388208 
-{"playerId":1796829219388208,"dose":37.5,"pendingCommandId":null}
-+ curl -fsS -X POST http://127.0.0.1:8080/admin/players/1796829219388208/reset -d 
-{"commandId":1,"playerId":1796829219388208,"action":"reset_radiation"}
-+ curl -fsS -X GET http://127.0.0.1:8080/commands/players/1796829219388208/pending 
-{"commandId":1,"playerId":1796829219388208}
++ curl -sS -X GET http://127.0.0.1:8080/admin/players/1796831193506938 
+HTTP 200
+{"playerId":1796831193506938,"dose":37.5,"pendingCommandId":null}
++ curl -sS -X POST http://127.0.0.1:8080/admin/players/1796831193506938/reset -d 
+HTTP 200
+{"commandId":1,"playerId":1796831193506938,"action":"reset_radiation"}
++ curl -sS -X GET http://127.0.0.1:8080/commands/players/1796831193506938/pending 
+HTTP 200
+{"commandId":1,"playerId":1796831193506938}
 + docker compose down
  Container dayz-radiation-checkpoint-gateway-1 Stopping 
  Container dayz-radiation-checkpoint-gateway-1 Stopped 
@@ -439,12 +456,12 @@ dayz-radiation-checkpoint-gateway-1    nginx:1.28-alpine                    "/do
  Container dayz-radiation-checkpoint-admin-1 Removed 
  Container dayz-radiation-checkpoint-commands-1 Stopping 
  Container dayz-radiation-checkpoint-doses-1 Stopping 
- Container dayz-radiation-checkpoint-commands-1 Stopped 
- Container dayz-radiation-checkpoint-commands-1 Removing 
  Container dayz-radiation-checkpoint-doses-1 Stopped 
  Container dayz-radiation-checkpoint-doses-1 Removing 
- Container dayz-radiation-checkpoint-commands-1 Removed 
+ Container dayz-radiation-checkpoint-commands-1 Stopped 
+ Container dayz-radiation-checkpoint-commands-1 Removing 
  Container dayz-radiation-checkpoint-doses-1 Removed 
+ Container dayz-radiation-checkpoint-commands-1 Removed 
  Container dayz-radiation-checkpoint-db-1 Stopping 
  Container dayz-radiation-checkpoint-db-1 Stopped 
  Container dayz-radiation-checkpoint-db-1 Removing 
@@ -456,8 +473,8 @@ dayz-radiation-checkpoint-gateway-1    nginx:1.28-alpine                    "/do
  Network dayz-radiation-checkpoint_radiation Created 
  Container dayz-radiation-checkpoint-db-1 Creating 
  Container dayz-radiation-checkpoint-db-1 Created 
- Container dayz-radiation-checkpoint-doses-1 Creating 
  Container dayz-radiation-checkpoint-commands-1 Creating 
+ Container dayz-radiation-checkpoint-doses-1 Creating 
  Container dayz-radiation-checkpoint-doses-1 Created 
  Container dayz-radiation-checkpoint-commands-1 Created 
  Container dayz-radiation-checkpoint-admin-1 Creating 
@@ -469,28 +486,159 @@ dayz-radiation-checkpoint-gateway-1    nginx:1.28-alpine                    "/do
  Container dayz-radiation-checkpoint-db-1 Waiting 
  Container dayz-radiation-checkpoint-db-1 Waiting 
  Container dayz-radiation-checkpoint-db-1 Healthy 
- Container dayz-radiation-checkpoint-commands-1 Starting 
  Container dayz-radiation-checkpoint-db-1 Healthy 
  Container dayz-radiation-checkpoint-doses-1 Starting 
+ Container dayz-radiation-checkpoint-commands-1 Starting 
  Container dayz-radiation-checkpoint-doses-1 Started 
  Container dayz-radiation-checkpoint-commands-1 Started 
  Container dayz-radiation-checkpoint-admin-1 Starting 
  Container dayz-radiation-checkpoint-admin-1 Started 
  Container dayz-radiation-checkpoint-gateway-1 Starting 
  Container dayz-radiation-checkpoint-gateway-1 Started 
-+ curl -fsS -X GET http://127.0.0.1:8080/admin/players/1796829219388208 
-{"playerId":1796829219388208,"dose":37.5,"pendingCommandId":1}
-+ curl -fsS -X PUT http://127.0.0.1:8080/doses/players/1796829219388208/dose -H Content-Type: application/json -d {"value":0}
++ curl -sS -X GET http://127.0.0.1:8080/doses/players/1796831193506938/dose 
+HTTP 200
+{"value":37.5}
++ curl -sS -X GET http://127.0.0.1:8080/admin/players/1796831193506938 
+HTTP 200
+{"playerId":1796831193506938,"dose":37.5,"pendingCommandId":1}
++ curl -sS -X PUT http://127.0.0.1:8080/doses/players/1796831193506938/dose -H Content-Type: application/json -d {"value":0}
+HTTP 200
 {"value":0}
-+ curl -fsS -X POST http://127.0.0.1:8080/commands/commands/1/ack -d 
++ curl -sS -X POST http://127.0.0.1:8080/commands/commands/1/ack -d 
+HTTP 204
 
-+ curl -fsS -X GET http://127.0.0.1:8080/admin/players/1796829219388208 
-{"playerId":1796829219388208,"dose":0,"pendingCommandId":null}
++ curl -sS -X GET http://127.0.0.1:8080/admin/players/1796831193506938 
+HTTP 200
+{"playerId":1796831193506938,"dose":0,"pendingCommandId":null}
 + docker compose ps
 NAME                                   IMAGE                                COMMAND                  SERVICE    CREATED         STATUS                   PORTS
-dayz-radiation-checkpoint-admin-1      dayz-radiation-checkpoint-admin      "dotnet Service.dll"     admin      6 seconds ago   Up 2 seconds             
+dayz-radiation-checkpoint-admin-1      dayz-radiation-checkpoint-admin      "dotnet Service.dll"     admin      6 seconds ago   Up 2 seconds             8080/tcp
 dayz-radiation-checkpoint-commands-1   dayz-radiation-checkpoint-commands   "dotnet Service.dll"     commands   6 seconds ago   Up 2 seconds             
 dayz-radiation-checkpoint-db-1         postgres:16                          "docker-entrypoint.s…"   db         6 seconds ago   Up 5 seconds (healthy)   5432/tcp
 dayz-radiation-checkpoint-doses-1      dayz-radiation-checkpoint-doses      "dotnet Service.dll"     doses      6 seconds ago   Up 2 seconds             
 dayz-radiation-checkpoint-gateway-1    nginx:1.28-alpine                    "/docker-entrypoint.…"   gateway    6 seconds ago   Up 1 second              127.0.0.1:8080->80/tcp
++ curl -sS -X DELETE http://127.0.0.1:8080/doses/players/1796831193506938/dose 
+HTTP 204
+
++ curl -sS -X GET http://127.0.0.1:8080/doses/players/1796831193506938/dose 
+HTTP 404
+
++ docker compose logs --no-color --tail=80 db doses gateway
+db-1  | 
+gateway-1  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+db-1  | PostgreSQL Database directory appears to contain a database; Skipping initialization
+db-1  | 
+gateway-1  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+db-1  | 2026-12-09 15:47:05.930 UTC [1] LOG:  starting PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+db-1  | 2026-12-09 15:47:05.930 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+db-1  | 2026-12-09 15:47:05.930 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+db-1  | 2026-12-09 15:47:05.931 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+db-1  | 2026-12-09 15:47:05.934 UTC [29] LOG:  database system was shut down at 2026-12-09 15:47:05 UTC
+db-1  | 2026-12-09 15:47:05.938 UTC [1] LOG:  database system is ready to accept connections
+gateway-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+gateway-1  | 10-listen-on-ipv6-by-default.sh: info: can not modify /etc/nginx/conf.d/default.conf (read-only file system?)
+gateway-1  | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+gateway-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+gateway-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+gateway-1  | /docker-entrypoint.sh: Configuration complete; ready for start up
+gateway-1  | 2026/12/09 15:47:09 [notice] 1#1: using the "epoll" event method
+gateway-1  | 2026/12/09 15:47:09 [notice] 1#1: nginx/1.28.3
+gateway-1  | 2026/12/09 15:47:09 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+gateway-1  | 2026/12/09 15:47:09 [notice] 1#1: OS: Linux 7.0.0-1020-azure
+gateway-1  | 2026/12/09 15:47:09 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 65536:65536
+gateway-1  | 2026/12/09 15:47:09 [notice] 1#1: start worker processes
+gateway-1  | 2026/12/09 15:47:09 [notice] 1#1: start worker process 21
+gateway-1  | 2026/12/09 15:47:09 [notice] 1#1: start worker process 22
+gateway-1  | 2026/12/09 15:47:09 [notice] 1#1: start worker process 23
+gateway-1  | 2026/12/09 15:47:09 [notice] 1#1: start worker process 24
+gateway-1  | 2026/12/09 15:47:09 [error] 21#21: *1 no live upstreams while connecting to upstream, client: 172.18.0.1, server: , request: "GET /admin/players/1796831193506938 HTTP/1.1", upstream: "http://admin_api/players/1796831193506938", host: "127.0.0.1:8080"
+gateway-1  | 172.18.0.1 - - [09/Dec/2026:15:47:09 +0000] "GET /admin/players/1796831193506938 HTTP/1.1" 502 157 "-" "curl/8.18.0" "-"
+gateway-1  | 172.18.0.1 - - [09/Dec/2026:15:47:11 +0000] "GET /admin/players/1796831193506938 HTTP/1.1" 200 73 "-" "curl/8.18.0" "-"
+gateway-1  | 172.18.0.1 - - [09/Dec/2026:15:47:11 +0000] "GET /doses/players/1796831193506938/dose HTTP/1.1" 200 24 "-" "curl/8.18.0" "-"
+gateway-1  | 172.18.0.1 - - [09/Dec/2026:15:47:11 +0000] "GET /admin/players/1796831193506938 HTTP/1.1" 200 73 "-" "curl/8.18.0" "-"
+gateway-1  | 172.18.0.1 - - [09/Dec/2026:15:47:11 +0000] "PUT /doses/players/1796831193506938/dose HTTP/1.1" 200 21 "-" "curl/8.18.0" "-"
+gateway-1  | 172.18.0.1 - - [09/Dec/2026:15:47:11 +0000] "POST /commands/commands/1/ack HTTP/1.1" 204 0 "-" "curl/8.18.0" "-"
+gateway-1  | 172.18.0.1 - - [09/Dec/2026:15:47:11 +0000] "GET /admin/players/1796831193506938 HTTP/1.1" 200 73 "-" "curl/8.18.0" "-"
+gateway-1  | 172.18.0.1 - - [09/Dec/2026:15:47:11 +0000] "DELETE /doses/players/1796831193506938/dose HTTP/1.1" 204 0 "-" "curl/8.18.0" "-"
+gateway-1  | 172.18.0.1 - - [09/Dec/2026:15:47:11 +0000] "GET /doses/players/1796831193506938/dose HTTP/1.1" 404 0 "-" "curl/8.18.0" "-"
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+doses-1    |       Request starting HTTP/1.1 GET http://doses:8080/players/1796831193506938/dose - - -
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+doses-1    |       Executing endpoint 'HTTP: GET /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+doses-1    |       Setting HTTP status code 200.
+doses-1    | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+doses-1    |       Writing value of type 'Dose' as Json.
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+doses-1    |       Executed endpoint 'HTTP: GET /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+doses-1    |       Request finished HTTP/1.1 GET http://doses:8080/players/1796831193506938/dose - 200 - application/json;+charset=utf-8 176.0110ms
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+doses-1    |       Request starting HTTP/1.1 GET http://doses_api/players/1796831193506938/dose - - -
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+doses-1    |       Executing endpoint 'HTTP: GET /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+doses-1    |       Setting HTTP status code 200.
+doses-1    | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+doses-1    |       Writing value of type 'Dose' as Json.
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+doses-1    |       Executed endpoint 'HTTP: GET /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+doses-1    |       Request finished HTTP/1.1 GET http://doses_api/players/1796831193506938/dose - 200 - application/json;+charset=utf-8 3.4095ms
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+doses-1    |       Request starting HTTP/1.1 GET http://doses:8080/players/1796831193506938/dose - - -
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+doses-1    |       Executing endpoint 'HTTP: GET /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+doses-1    |       Setting HTTP status code 200.
+doses-1    | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+doses-1    |       Writing value of type 'Dose' as Json.
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+doses-1    |       Executed endpoint 'HTTP: GET /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+doses-1    |       Request finished HTTP/1.1 GET http://doses:8080/players/1796831193506938/dose - 200 - application/json;+charset=utf-8 1.0142ms
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+doses-1    |       Request starting HTTP/1.1 PUT http://doses_api/players/1796831193506938/dose - application/json 11
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+doses-1    |       Executing endpoint 'HTTP: PUT /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+doses-1    |       Setting HTTP status code 200.
+doses-1    | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+doses-1    |       Writing value of type 'Dose' as Json.
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+doses-1    |       Executed endpoint 'HTTP: PUT /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+doses-1    |       Request finished HTTP/1.1 PUT http://doses_api/players/1796831193506938/dose - 200 - application/json;+charset=utf-8 11.2946ms
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+doses-1    |       Request starting HTTP/1.1 GET http://doses:8080/players/1796831193506938/dose - - -
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+doses-1    |       Executing endpoint 'HTTP: GET /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+doses-1    |       Setting HTTP status code 200.
+doses-1    | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+doses-1    |       Writing value of type 'Dose' as Json.
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+doses-1    |       Executed endpoint 'HTTP: GET /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+doses-1    |       Request finished HTTP/1.1 GET http://doses:8080/players/1796831193506938/dose - 200 - application/json;+charset=utf-8 1.0495ms
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+doses-1    |       Request starting HTTP/1.1 DELETE http://doses_api/players/1796831193506938/dose - - -
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+doses-1    |       Executing endpoint 'HTTP: DELETE /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Http.Result.NoContentResult[1]
+doses-1    |       Setting HTTP status code 204.
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+doses-1    |       Executed endpoint 'HTTP: DELETE /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+doses-1    |       Request finished HTTP/1.1 DELETE http://doses_api/players/1796831193506938/dose - 204 - - 2.5062ms
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+doses-1    |       Request starting HTTP/1.1 GET http://doses_api/players/1796831193506938/dose - - -
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+doses-1    |       Executing endpoint 'HTTP: GET /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Http.Result.NotFoundObjectResult[1]
+doses-1    |       Setting HTTP status code 404.
+doses-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+doses-1    |       Executed endpoint 'HTTP: GET /players/{id:long:min(1)}/dose'
+doses-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+doses-1    |       Request finished HTTP/1.1 GET http://doses_api/players/1796831193506938/dose - 404 0 - 1.1176ms
 PASS: доза и команда пережили пересоздание контейнеров, сброс подтверждён.
