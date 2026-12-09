@@ -33,11 +33,14 @@ wait_for() {
 }
 
 api() {
-    local method=$1 url=$2
-    shift 2
-    echo "+ curl -fsS -X $method $url $*"
-    response=$(curl -fsS --max-time 10 -X "$method" "$url" "$@")
-    echo "$response"
+    local expected=$1 method=$2 url=$3 result status
+    shift 3
+    echo "+ curl -sS -X $method $url $*"
+    result=$(curl -sS --max-time 10 -w $'\n%{http_code}' -X "$method" "$url" "$@")
+    status=${result##*$'\n'}
+    response=${result%$'\n'*}
+    printf 'HTTP %s\n%s\n' "$status" "$response"
+    [[ $status == "$expected" ]] || { echo "Ожидался HTTP $expected" >&2; return 1; }
 }
 
 player=$(date +%s%6N)
@@ -51,23 +54,32 @@ wait_for "$pending" 200
 wait_for "$card" 404
 run_compose ps
 
-api PUT "$dose" -H 'Content-Type: application/json' -d '{"value":37.5}'
-api GET "$card"
+api 201 POST "$dose" -H 'Content-Type: application/json' -d '{"value":12}'
+api 409 POST "$dose" -H 'Content-Type: application/json' -d '{"value":99}'
+api 200 GET "$dose"
+jq -e '.value == 12' <<<"$response" >/dev/null
+api 200 PUT "$dose" -H 'Content-Type: application/json' -d '{"value":37.5}'
+api 200 GET "$card"
 jq -e '.dose == 37.5' <<<"$response" >/dev/null
-api POST "$card/reset" -d ''
+api 200 POST "$card/reset" -d ''
 command_id=$(jq -er '.commandId | select(type == "number" and . > 0)' <<<"$response")
-api GET "$pending"
+api 200 GET "$pending"
 jq -e --argjson id "$command_id" '.commandId == $id' <<<"$response" >/dev/null
 
 run_compose down
 run_compose up -d
 wait_for "$card" 200
-api GET "$card"
+api 200 GET "$dose"
+jq -e '.value == 37.5' <<<"$response" >/dev/null
+api 200 GET "$card"
 jq -e --argjson id "$command_id" '.dose == 37.5 and .pendingCommandId == $id' <<<"$response" >/dev/null
 
-api PUT "$dose" -H 'Content-Type: application/json' -d '{"value":0}'
-api POST "$gateway/commands/commands/$command_id/ack" -d ''
-api GET "$card"
+api 200 PUT "$dose" -H 'Content-Type: application/json' -d '{"value":0}'
+api 204 POST "$gateway/commands/commands/$command_id/ack" -d ''
+api 200 GET "$card"
 jq -e '.dose == 0 and has("pendingCommandId") and .pendingCommandId == null' <<<"$response" >/dev/null
 run_compose ps
+api 204 DELETE "$dose"
+api 404 GET "$dose"
+run_compose logs --no-color --tail=80 db doses gateway
 echo 'PASS: доза и команда пережили пересоздание контейнеров, сброс подтверждён.'

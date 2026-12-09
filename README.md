@@ -76,13 +76,38 @@ docker compose ps
 
 ## Проверка работы на Linux
 
+### Контрольная точка Compose
+
+Сущность CRUD — последний снимок дозы радиации игрока. Его ключ — `player_id` в таблице `doses.snapshots`. Внешний маршрут NGINX — `/doses/players/{id}/dose`. Сервис doses получает строку подключения из `ConnectionStrings__Store` и обращается к `db:5432` в сети radiation. PostgreSQL использует `POSTGRES_DB`, `POSTGRES_USER` и `POSTGRES_PASSWORD` из Compose; doses стартует после успешной проверки готовности db. Том `db_data` смонтирован в `/var/lib/postgresql/data`.
+
+Для ручной проверки выполните команды в Bash из корня репозитория. Переменная url сохраняет один идентификатор игрока на весь прогон. Между запуском контейнеров и первым запросом API может потребоваться несколько секунд.
+
+```bash
+docker compose up --build -d
+docker compose ps
+url="http://127.0.0.1:8080/doses/players/$(date +%s%6N)/dose"
+curl -i -X POST "$url" -H 'Content-Type: application/json' -d '{"value":12}'
+curl -i "$url"
+curl -i -X PUT "$url" -H 'Content-Type: application/json' -d '{"value":37.5}'
+docker compose down
+docker compose up -d
+curl -fi --retry 20 --retry-all-errors --retry-delay 1 "$url"
+curl -i -X DELETE "$url"
+curl -i "$url"
+docker compose logs --no-color --tail=80 db doses gateway
+```
+
+POST создаёт снимок (201), повторный POST возвращает 409. GET показывает исходную дозу 12. PUT заменяет её на 37.5; после пересоздания контейнеров GET возвращает 37.5 для того же игрока. DELETE возвращает 204, следующий GET — 404. Игровой клиент также может отправить первый снимок через PUT.
+
+### Автоматическая демонстрация
+
 Из корня репозитория запустите сценарий целиком:
 
 ```bash
 ./demo.sh
 ```
 
-Скрипт сам запускает Compose, выводит список контейнеров и через curl записывает дозу 37.5 для нового игрока. Затем запрашивает сброс, пересоздаёт контейнеры с сохранением тома и сверяет дозу и номер команды. В конце он передаёт дозу 0 и подтверждает сброс. При успехе последняя строка содержит PASS. Команды и ответы сохраняются в `docs/demo-output.txt` для сдачи, стенд остаётся запущенным.
+Скрипт запускает Compose, проверяет CRUD, очередь сброса и сохранность данных после пересоздания контейнеров. В конце он удаляет свой тестовый снимок, проверяет HTTP 404 и выводит журналы. Успешный прогон заканчивается строкой PASS. [Протокол Compose, curl и логов](docs/demo-output.txt).
 
 Пример ручного прогона для Bash:
 
