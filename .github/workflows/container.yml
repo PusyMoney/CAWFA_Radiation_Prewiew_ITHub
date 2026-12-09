@@ -1,0 +1,47 @@
+name: Single container checkpoint
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['admin/**', '.github/workflows/container.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Check native process and Docker container
+        shell: bash
+        run: |
+          set -euo pipefail
+          exec > >(tee container-output.txt) 2>&1
+          set -x
+          dotnet build admin/Service.csproj -c Release
+          dotnet admin/bin/Release/net8.0/Service.dll --urls http://127.0.0.1:5080 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          check_api() {
+            curl --retry 20 --retry-delay 1 --retry-connrefused --max-time 5 -fsS "$1" | +              tee response.json
+            echo
+            jq -e '.service == "dayz-radiation-admin" and .status == "ok"' response.json
+          }
+          check_api http://127.0.0.1:5080/health
+          kill "$pid"
+          wait "$pid" || true
+          trap - EXIT
+          docker build --progress=plain -t dayz-radiation-admin:checkpoint ./admin
+          docker run -d --name dayz-admin-demo -p 127.0.0.1:8080:8080 dayz-radiation-admin:checkpoint
+          docker ps --filter name=dayz-admin-demo
+          check_api http://127.0.0.1:8080/health
+          docker logs dayz-admin-demo
+          docker stop dayz-admin-demo
+          echo 'PASS: native and container HTTP checks succeeded.'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: container-output
+          path: container-output.txt

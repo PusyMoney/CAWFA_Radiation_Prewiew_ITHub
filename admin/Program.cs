@@ -4,7 +4,7 @@ using System.Text.Json;
 var builder = WebApplication.CreateBuilder(args);
 foreach (var name in new[] { "doses", "commands" })
 {
-    var address = new Uri(builder.Configuration[$"Services:{name}"]!);
+    var address = new Uri(builder.Configuration[$"Services:{name}"] ?? $"http://{name}:8080");
     builder.Services.AddHttpClient(name, client =>
     {
         client.BaseAddress = address;
@@ -19,6 +19,8 @@ app.Use(async (context, next) =>
     catch (HttpRequestException) { context.Response.StatusCode = 502; }
     catch (TaskCanceledException) { context.Response.StatusCode = 504; }
 });
+
+app.MapGet("/health", () => Results.Ok(new { service = "dayz-radiation-admin", status = "ok" }));
 
 app.MapGet("/players/{id:long:min(1)}", async (long id, IHttpClientFactory clients) =>
 {

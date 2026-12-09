@@ -12,7 +12,35 @@
 
 [Разбор конфликта и команды для проверки](git-conflict.md) · [Граф веток GitHub Network](https://github.com/PusyMoney/CAWFA_Radiation_Prewiew_ITHub/network)
 
-## Запуск
+## Контрольная точка «Контейнер»
+
+В сервисе администратора DayZ маршрут `GET /health` показывает, что HTTP-процесс запущен. Проверка выполняется автономно. Маршруты карточки игрока и сброса дозы используют полный стенд Compose.
+
+**Локально без Docker.** Из корня репозитория запустите приложение с .NET SDK 8:
+
+```bash
+dotnet run --project admin/Service.csproj --urls http://127.0.0.1:5080
+```
+
+Во втором терминале выполните `curl -i http://127.0.0.1:5080/health`. Ожидается HTTP 200 и JSON `{"service":"dayz-radiation-admin","status":"ok"}`. Первый терминал можно остановить сочетанием Ctrl+C.
+
+**В одном контейнере.** Из корня репозитория на Linux выполните:
+
+```bash
+docker build -t dayz-radiation-admin:checkpoint ./admin
+docker run -d --name dayz-admin-demo -p 127.0.0.1:8080:8080 dayz-radiation-admin:checkpoint
+docker ps --filter name=dayz-admin-demo
+curl -i --retry 10 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/health
+docker logs dayz-admin-demo
+docker stop dayz-admin-demo
+docker rm dayz-admin-demo
+```
+
+Порт 8080 хоста направлен на порт 8080 приложения в контейнере. Если порт хоста уже занимает NGINX из Compose, используйте `-p 127.0.0.1:8084:8080` и обращайтесь к `http://127.0.0.1:8084/health`.
+
+В [Dockerfile](admin/Dockerfile) первая стадия копирует файл проекта, восстанавливает зависимости, затем копирует исходник и публикует приложение. Вторая стадия получает опубликованные файлы, переключается на пользователя app и запускает Service.dll. Инструкция EXPOSE указывает внутренний порт, а параметр `docker run -p` публикует его на хосте. [Исходный код API](admin/Program.cs)
+
+## Запуск всей системы
 
 Учебная работа с файлами, правами и пакетами в Ubuntu представлена в [отчёте по Linux](linux-report.md). В нём собраны команды и снимки терминала VirtualBox.
 
