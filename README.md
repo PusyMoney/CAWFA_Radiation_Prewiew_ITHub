@@ -30,7 +30,7 @@ dotnet run --project admin/Service.csproj --urls http://127.0.0.1:5080
 docker build -t dayz-radiation-admin:checkpoint ./admin
 docker run -d --name dayz-admin-demo -p 127.0.0.1:8080:8080 dayz-radiation-admin:checkpoint
 docker ps --filter name=dayz-admin-demo
-curl -i --retry 10 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/health
+curl -i --retry 10 --retry-all-errors --retry-delay 1 http://127.0.0.1:8080/health
 docker logs dayz-admin-demo
 docker stop dayz-admin-demo
 docker rm dayz-admin-demo

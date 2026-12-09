@@ -26,7 +26,8 @@ jobs:
           pid=$!
           trap 'kill "$pid" 2>/dev/null || true' EXIT
           check_api() {
-            curl --retry 20 --retry-delay 1 --retry-connrefused --max-time 5 -fsS "$1" | tee response.json
+            curl --retry 20 --retry-delay 1 --retry-all-errors --max-time 5 -fsS -o response.json "$1"
+            cat response.json
             echo
             jq -e '.service == "dayz-radiation-admin" and .status == "ok"' response.json
           }
